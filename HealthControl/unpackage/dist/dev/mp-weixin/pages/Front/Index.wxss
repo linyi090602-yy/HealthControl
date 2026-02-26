@@ -1,0 +1,386 @@
+/* 需要放到文件最上面 */
+/* 水平间距 */
+/* 水平间距 */
+/*
+ 以下变量是默认值，如不需要修改可以不用给下面的变量重新赋值
+ */
+/* 水平间距 */
+/* 页面容器 */
+.page-container.data-v-b146bd57 {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fef2f2 0%, #ffffff 100%);
+}
+
+/* 内容包装器 */
+.content-wrapper.data-v-b146bd57 {
+  padding: 20rpx;
+  padding-bottom: 140rpx;
+}
+
+/* 健康卡片区域 */
+.health-cards-section.data-v-b146bd57 {
+  margin-top: 20rpx;
+}
+.cards-grid.data-v-b146bd57 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+  width: 100%;
+}
+
+/* 健康卡片基础样式 */
+.health-card.data-v-b146bd57 {
+  background-color: #ffffff;
+  border-radius: 24rpx;
+  padding: 28rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  position: relative;
+  min-height: 200rpx;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s ease;
+  border: 1rpx solid #f0f0f0;
+}
+.health-card.data-v-b146bd57:active {
+  transform: scale(0.98);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.12);
+}
+
+/* 卡片头部 */
+.card-header.data-v-b146bd57 {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8rpx;
+}
+.card-title.data-v-b146bd57 {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  line-height: 1.4;
+}
+
+/* 添加按钮 */
+.card-add-btn.data-v-b146bd57 {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  background-color: #f0f9ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* 标签 */
+.card-tag.data-v-b146bd57 {
+  background: linear-gradient(135deg, #86efac 0%, #4ade80 100%);
+  border-radius: 20rpx;
+  padding: 4rpx 12rpx;
+  box-shadow: 0 2rpx 4rpx rgba(34, 197, 94, 0.2);
+}
+.tag-text.data-v-b146bd57 {
+  font-size: 20rpx;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* 副标题 */
+.card-subtitle.data-v-b146bd57 {
+  font-size: 24rpx;
+  color: #666666;
+  margin-bottom: 16rpx;
+  line-height: 1.4;
+}
+
+/* 卡片内容 */
+.card-content.data-v-b146bd57 {
+  display: flex;
+  align-items: baseline;
+  gap: 8rpx;
+  margin-bottom: 16rpx;
+}
+.card-value.data-v-b146bd57 {
+  font-size: 40rpx;
+  font-weight: bold;
+  color: #333333;
+}
+.card-unit.data-v-b146bd57 {
+  font-size: 24rpx;
+  color: #999999;
+}
+.card-status.data-v-b146bd57 {
+  font-size: 28rpx;
+  color: #999999;
+}
+
+/* 进度条 */
+.card-progress.data-v-b146bd57 {
+  margin-bottom: 16rpx;
+}
+.progress-bar.data-v-b146bd57 {
+  width: 100%;
+  height: 8rpx;
+  background-color: #f0f0f0;
+  border-radius: 4rpx;
+  overflow: hidden;
+}
+.progress-fill.data-v-b146bd57 {
+  height: 100%;
+  background: linear-gradient(90deg, #60a5fa 0%, #3b82f6 100%);
+  border-radius: 4rpx;
+  transition: width 0.3s ease;
+}
+
+/* 功能按钮 */
+.card-feature-btn.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fca5a5 0%, #ef4444 100%);
+  border-radius: 20rpx;
+  padding: 6rpx 12rpx;
+  margin-bottom: 16rpx;
+  align-self: flex-start;
+  box-shadow: 0 2rpx 4rpx rgba(239, 68, 68, 0.2);
+}
+.feature-btn-text.data-v-b146bd57 {
+  font-size: 20rpx;
+  color: #ffffff;
+  font-weight: 500;
+}
+
+/* 图标容器 */
+.card-icon-wrapper.data-v-b146bd57 {
+  position: absolute;
+  bottom: 24rpx;
+  right: 24rpx;
+  width: 60rpx;
+  height: 60rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.card-icon.data-v-b146bd57 {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 12rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 32rpx;
+}
+
+/* 不同卡片的图标背景色 */
+.card-icon.health-record.data-v-b146bd57 {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+.card-icon.diet-calories.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+.card-icon.sport.data-v-b146bd57 {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+}
+.card-icon.diet.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+.card-icon.steps.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+}
+.card-icon.weight.data-v-b146bd57 {
+  background: linear-gradient(135deg, #e9d5ff 0%, #ddd6fe 100%);
+}
+.card-icon.blood-sugar.data-v-b146bd57 {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+.card-icon.blood-pressure.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fecaca 0%, #fca5a5 100%);
+}
+.card-icon.heart-rate.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fda4af 0%, #fb7185 100%);
+}
+.card-icon.temperature.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+}
+.card-icon.sleep.data-v-b146bd57 {
+  background: linear-gradient(135deg, #c7d2fe 0%, #a5b4fc 100%);
+}
+.card-icon.water.data-v-b146bd57 {
+  background: linear-gradient(135deg, #bae6fd 0%, #7dd3fc 100%);
+}
+.card-icon.default-indicator.data-v-b146bd57 {
+  background: linear-gradient(135deg, #e5e7eb 0%, #d1d5db 100%);
+}
+.icon-image.data-v-b146bd57 {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 8rpx;
+}
+
+/* 设置卡片特殊样式 */
+.setting-card.data-v-b146bd57 {
+  grid-column: span 2;
+  border: 2rpx solid #10b981;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  min-height: 200rpx;
+  gap: 20rpx;
+}
+.setting-icon.data-v-b146bd57 {
+  position: static;
+  margin-bottom: 0;
+}
+.setting-title.data-v-b146bd57 {
+  font-size: 32rpx;
+  color: #10b981;
+  font-weight: 600;
+}
+.card-icon.setting.data-v-b146bd57 {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+  width: 80rpx;
+  height: 80rpx;
+  font-size: 40rpx;
+}
+
+/* 快捷功能区域 */
+.quick-functions.data-v-b146bd57 {
+  margin-top: 32rpx;
+  display: flex;
+  justify-content: space-around;
+  background-color: #ffffff;
+  border-radius: 24rpx;
+  padding: 32rpx 20rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  border: 1rpx solid #f0f0f0;
+}
+.function-item.data-v-b146bd57 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12rpx;
+  flex: 1;
+}
+.function-icon.data-v-b146bd57 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+}
+.function-icon.health-view.data-v-b146bd57 {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+.function-icon.ai-analyse.data-v-b146bd57 {
+  background: linear-gradient(135deg, #e9d5ff 0%, #ddd6fe 100%);
+}
+.function-icon.article.data-v-b146bd57 {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+.function-icon.recipe.data-v-b146bd57 {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+}
+.function-label.data-v-b146bd57 {
+  font-size: 24rpx;
+  color: #666666;
+  text-align: center;
+}
+
+/* 健康资讯 */
+.health-news.data-v-b146bd57 {
+  margin-bottom: var(--spacing-base);
+}
+.news-list.data-v-b146bd57 {
+  background: white;
+  border-radius: var(--border-radius-base);
+  overflow: hidden;
+  box-shadow: var(--box-shadow-sm);
+}
+.news-item.data-v-b146bd57 {
+  display: flex;
+  padding: var(--spacing-base);
+  border-bottom: 1rpx solid var(--border-color-light);
+  transition: var(--transition-base);
+}
+.news-item.data-v-b146bd57:last-child {
+  border-bottom: none;
+}
+.news-item.data-v-b146bd57:active {
+  background-color: var(--bg-color-hover);
+}
+.news-content.data-v-b146bd57 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-right: var(--spacing-base);
+}
+.news-title.data-v-b146bd57 {
+  font-size: var(--font-size-base);
+  color: var(--text-color);
+  font-weight: 500;
+  margin-bottom: var(--spacing-xs);
+}
+.news-desc.data-v-b146bd57 {
+  font-size: var(--font-size-sm);
+  color: var(--text-color-light);
+  margin-bottom: var(--spacing-xs);
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+/* 文章元信息容器 */
+.news-meta.data-v-b146bd57 {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+.news-time.data-v-b146bd57 {
+  font-size: var(--font-size-xs);
+  color: var(--text-color-lighter);
+}
+.news-category.data-v-b146bd57 {
+  font-size: var(--font-size-xs);
+  color: var(--primary-color);
+  background: var(--primary-color-light);
+  padding: 2rpx 8rpx;
+  border-radius: 8rpx;
+}
+.news-views.data-v-b146bd57 {
+  font-size: var(--font-size-xs);
+  color: var(--text-color-lighter);
+}
+.news-image.data-v-b146bd57 {
+  width: 120rpx;
+  height: 80rpx;
+  border-radius: var(--border-radius-sm);
+  background: var(--bg-color-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.placeholder-icon.data-v-b146bd57 {
+  font-size: 40rpx;
+}
+
+/* 封面图片样式 */
+.cover-image.data-v-b146bd57 {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--border-radius-sm);
+}
+
+/* 无数据状态样式 */
+.no-data.data-v-b146bd57 {
+  padding: var(--spacing-xl);
+  text-align: center;
+}
+.no-data-text.data-v-b146bd57 {
+  font-size: var(--font-size-sm);
+  color: var(--text-color-lighter);
+}

@@ -1,0 +1,54 @@
+{
+  "pages": [
+    "pages/Front/Index",
+    "pages/Front/Login",
+    "pages/Front/Register",
+    "pages/Front/ForgetPassword",
+    "pages/Front/UserCenter",
+    "pages/Front/PasswordEdit",
+    "pages/Front/UserInfoEdit",
+    "pages/Front/HealthIndicatorList",
+    "pages/Front/HealthIndicatorTypeList",
+    "pages/Front/CommHealthIndicatorTypeList",
+    "pages/Front/BatchRecordForm",
+    "pages/Front/HealthIndicatorForm",
+    "pages/Front/HealthIndicatorRecordList",
+    "pages/Front/DietRecordList",
+    "pages/Front/FoodList",
+    "pages/Front/SportRecordList",
+    "pages/Front/SportList",
+    "pages/Front/HealthArticleList",
+    "pages/Front/HealthArticleDetail",
+    "pages/Front/MyHealthArticleList",
+    "pages/Front/HealthArticleForm",
+    "pages/Front/RecipeList",
+    "pages/Front/RecipeDetail",
+    "pages/Front/MyRecipeList",
+    "pages/Front/RecipeForm",
+    "pages/Front/CollectRecordList",
+    "pages/Front/LikeRecordList",
+    "pages/Front/HealthView",
+    "pages/Front/AiAnalyse",
+    "pages/Front/HealthNoticeList",
+    "pages/Front/HealthNoticeForm",
+    "pages/Front/WeChatBind",
+    "pages/Front/Discover"
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-app",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8",
+    "navigationStyle": "custom"
+  },
+  "permission": {
+    "scope.userLocation": {
+      "desc": "你的位置信息将用于小程序位置接口的效果展示"
+    }
+  },
+  "requiredPrivateInfos": [
+    "getLocation",
+    "chooseLocation"
+  ],
+  "usingComponents": {}
+}

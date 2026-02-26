@@ -1,0 +1,289 @@
+/* 需要放到文件最上面 */
+/* 水平间距 */
+/* 水平间距 */
+/*
+ 以下变量是默认值，如不需要修改可以不用给下面的变量重新赋值
+ */
+/* 水平间距 */
+/* 内容容器样式 */
+.content-wrapper.data-v-3e16dfb0 {
+  padding: 20rpx;
+  padding-bottom: 180rpx;
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fef2f2 0%, #ffffff 100%);
+}
+
+/* 日历容器样式 */
+.calendar-container.data-v-3e16dfb0 {
+  background-color: #fff;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  margin-bottom: 20rpx;
+}
+
+/* 选中日期显示卡片 */
+.selected-date-card.data-v-3e16dfb0 {
+  display: flex;
+  align-items: center;
+  padding: 24rpx 32rpx;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 20rpx;
+  margin-bottom: 24rpx;
+  box-shadow: 0 4rpx 12rpx rgba(59, 130, 246, 0.3);
+}
+.date-icon.data-v-3e16dfb0 {
+  font-size: 32rpx;
+  margin-right: 16rpx;
+}
+.date-text.data-v-3e16dfb0 {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* 饮食记录容器 */
+.diet-records-container.data-v-3e16dfb0 {
+  display: flex;
+  flex-direction: column;
+  gap: 24rpx;
+}
+
+/* 用餐时段样式 */
+.meal-section.data-v-3e16dfb0 {
+  background-color: #fff;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  border: 1rpx solid #f0f0f0;
+}
+.meal-header.data-v-3e16dfb0 {
+  padding: 32rpx;
+  background: linear-gradient(135deg, #f8fafc 0%, #ffffff 100%);
+  border-bottom: 1rpx solid #f0f0f0;
+}
+.meal-title-row.data-v-3e16dfb0 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+.meal-title-left.data-v-3e16dfb0 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+}
+.meal-icon.data-v-3e16dfb0 {
+  font-size: 36rpx;
+}
+.meal-name.data-v-3e16dfb0 {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: #333333;
+}
+.meal-calories-badge.data-v-3e16dfb0 {
+  display: flex;
+  align-items: baseline;
+  gap: 4rpx;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  padding: 12rpx 20rpx;
+  border-radius: 20rpx;
+  box-shadow: 0 2rpx 8rpx rgba(251, 191, 36, 0.2);
+}
+.calories-value.data-v-3e16dfb0 {
+  font-size: 32rpx;
+  font-weight: 700;
+  color: #92400e;
+}
+.calories-unit.data-v-3e16dfb0 {
+  font-size: 24rpx;
+  color: #92400e;
+  font-weight: 500;
+}
+.nutrition-info.data-v-3e16dfb0 {
+  display: flex;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+.nutrition-tag.data-v-3e16dfb0 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12rpx 20rpx;
+  border-radius: 16rpx;
+  min-width: 120rpx;
+}
+.nutrition-tag.protein.data-v-3e16dfb0 {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+.nutrition-tag.carb.data-v-3e16dfb0 {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+.nutrition-tag.fat.data-v-3e16dfb0 {
+  background: linear-gradient(135deg, #fed7aa 0%, #fdba74 100%);
+}
+.nutrition-label.data-v-3e16dfb0 {
+  font-size: 22rpx;
+  color: #666666;
+  margin-bottom: 4rpx;
+}
+.nutrition-value.data-v-3e16dfb0 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+}
+
+/* 食物记录样式 */
+.food-records.data-v-3e16dfb0 {
+  padding: 0;
+}
+.food-item.data-v-3e16dfb0 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24rpx 32rpx;
+  border-bottom: 1rpx solid #f5f5f5;
+  transition: background-color 0.2s ease;
+}
+.food-item.data-v-3e16dfb0:last-child {
+  border-bottom: none;
+}
+.food-item.data-v-3e16dfb0:active {
+  background-color: #fafafa;
+}
+.food-info.data-v-3e16dfb0 {
+  display: flex;
+  align-items: center;
+  flex: 1;
+  gap: 20rpx;
+}
+.food-image-wrapper.data-v-3e16dfb0 {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  background-color: #f5f5f5;
+  flex-shrink: 0;
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.1);
+}
+.food-image.data-v-3e16dfb0 {
+  width: 100%;
+  height: 100%;
+}
+.food-details.data-v-3e16dfb0 {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 8rpx;
+}
+.food-name.data-v-3e16dfb0 {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: #333333;
+  line-height: 1.4;
+}
+.food-meta.data-v-3e16dfb0 {
+  display: flex;
+  align-items: center;
+  gap: 8rpx;
+  flex-wrap: wrap;
+}
+.food-unit.data-v-3e16dfb0 {
+  font-size: 26rpx;
+  color: #666666;
+}
+.food-separator.data-v-3e16dfb0 {
+  font-size: 24rpx;
+  color: #cccccc;
+}
+.food-calories.data-v-3e16dfb0 {
+  font-size: 26rpx;
+  color: #3b82f6;
+  font-weight: 600;
+}
+.food-time.data-v-3e16dfb0 {
+  font-size: 24rpx;
+  color: #999999;
+}
+.food-actions.data-v-3e16dfb0 {
+  padding: 12rpx;
+  border-radius: 12rpx;
+  background-color: #fff5f5;
+  transition: all 0.2s ease;
+}
+.food-actions.data-v-3e16dfb0:active {
+  background-color: #ffe5e5;
+  transform: scale(0.95);
+}
+
+/* 空状态样式 */
+.empty-state.data-v-3e16dfb0 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 120rpx 40rpx;
+  background-color: #fff;
+  border-radius: 24rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  margin-top: 40rpx;
+}
+.empty-icon-wrapper.data-v-3e16dfb0 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 32rpx;
+  box-shadow: 0 4rpx 12rpx rgba(251, 191, 36, 0.2);
+}
+.empty-icon.data-v-3e16dfb0 {
+  font-size: 60rpx;
+}
+.empty-text.data-v-3e16dfb0 {
+  font-size: 32rpx;
+  color: #666666;
+  font-weight: 500;
+  margin-bottom: 12rpx;
+}
+.empty-hint.data-v-3e16dfb0 {
+  font-size: 26rpx;
+  color: #999999;
+}
+.bottom-spacer.data-v-3e16dfb0 {
+  height: 40rpx;
+}
+
+/* 浮动添加按钮样式 */
+.floating-add-btn.data-v-3e16dfb0 {
+  position: fixed;
+  bottom: 40rpx;
+  right: 40rpx;
+  width: 120rpx;
+  height: 120rpx;
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 24rpx rgba(59, 130, 246, 0.4);
+  z-index: 999;
+  transition: all 0.3s ease;
+}
+
+/* 按钮点击效果 */
+.floating-add-btn.data-v-3e16dfb0:active {
+  transform: scale(0.92);
+  box-shadow: 0 4rpx 12rpx rgba(59, 130, 246, 0.3);
+}
+
+/* 按钮文本样式 */
+.btn-text.data-v-3e16dfb0 {
+  color: #fff;
+  font-size: 22rpx;
+  margin-top: 8rpx;
+  font-weight: 500;
+}

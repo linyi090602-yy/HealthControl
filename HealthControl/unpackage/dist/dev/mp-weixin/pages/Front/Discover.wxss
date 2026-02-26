@@ -1,0 +1,240 @@
+/* 需要放到文件最上面 */
+/* 水平间距 */
+/* 水平间距 */
+/*
+ 以下变量是默认值，如不需要修改可以不用给下面的变量重新赋值
+ */
+/* 水平间距 */
+.discover-container.data-v-53d0e073 {
+  min-height: 100vh;
+  background: linear-gradient(180deg, #fef2f2 0%, #ffffff 100%);
+}
+.content-wrapper.data-v-53d0e073 {
+  padding: 20rpx;
+  padding-bottom: 140rpx;
+}
+
+/* 功能入口区域 */
+.function-section.data-v-53d0e073 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20rpx;
+  margin-bottom: 32rpx;
+}
+.function-card.data-v-53d0e073 {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 32rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  border: 1rpx solid #f0f0f0;
+  transition: all 0.3s ease;
+}
+.function-card.data-v-53d0e073:active {
+  transform: scale(0.98);
+  box-shadow: 0 2rpx 8rpx rgba(0, 0, 0, 0.12);
+}
+.function-icon.data-v-53d0e073 {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40rpx;
+  margin-bottom: 16rpx;
+}
+.function-icon.health-knowledge.data-v-53d0e073 {
+  background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+}
+.function-icon.recipe.data-v-53d0e073 {
+  background: linear-gradient(135deg, #d1fae5 0%, #a7f3d0 100%);
+}
+.function-icon.health-view.data-v-53d0e073 {
+  background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%);
+}
+.function-icon.ai-analyse.data-v-53d0e073 {
+  background: linear-gradient(135deg, #e9d5ff 0%, #ddd6fe 100%);
+}
+.function-label.data-v-53d0e073 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  margin-bottom: 8rpx;
+}
+.function-desc.data-v-53d0e073 {
+  font-size: 22rpx;
+  color: #666666;
+  text-align: center;
+}
+
+/* 区块卡片 */
+.section-card.data-v-53d0e073 {
+  background: #ffffff;
+  border-radius: 24rpx;
+  padding: 32rpx 24rpx;
+  margin-bottom: 32rpx;
+  box-shadow: 0 4rpx 16rpx rgba(0, 0, 0, 0.08);
+  border: 1rpx solid #f0f0f0;
+}
+.section-title-section.data-v-53d0e073 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 24rpx;
+  position: relative;
+}
+.title-line.data-v-53d0e073 {
+  width: 60rpx;
+  height: 2rpx;
+  background: linear-gradient(90deg, transparent 0%, #60a5fa 100%);
+}
+.title-line.data-v-53d0e073:last-child {
+  background: linear-gradient(90deg, #60a5fa 0%, transparent 100%);
+}
+.section-title-text.data-v-53d0e073 {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 20rpx;
+}
+.more-link.data-v-53d0e073 {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  gap: 4rpx;
+}
+.more-text.data-v-53d0e073 {
+  font-size: 24rpx;
+  color: #60a5fa;
+}
+
+/* 文章列表 */
+.article-list.data-v-53d0e073 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.article-item.data-v-53d0e073 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20rpx;
+  background: #fafafa;
+  border-radius: 16rpx;
+  transition: all 0.3s ease;
+}
+.article-item.data-v-53d0e073:active {
+  background: #f5f5f5;
+  transform: scale(0.98);
+}
+.article-left.data-v-53d0e073 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.article-title.data-v-53d0e073 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.article-meta.data-v-53d0e073 {
+  display: flex;
+  gap: 16rpx;
+  align-items: center;
+}
+.meta-item.data-v-53d0e073 {
+  font-size: 22rpx;
+  color: #999999;
+}
+.article-cover.data-v-53d0e073 {
+  width: 120rpx;
+  height: 80rpx;
+  border-radius: 12rpx;
+  overflow: hidden;
+  margin-left: 16rpx;
+  flex-shrink: 0;
+}
+.cover-image.data-v-53d0e073 {
+  width: 100%;
+  height: 100%;
+}
+
+/* 食谱列表 */
+.recipe-list.data-v-53d0e073 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.recipe-item.data-v-53d0e073 {
+  display: flex;
+  align-items: center;
+  gap: 20rpx;
+  padding: 20rpx;
+  background: #fafafa;
+  border-radius: 16rpx;
+  transition: all 0.3s ease;
+}
+.recipe-item.data-v-53d0e073:active {
+  background: #f5f5f5;
+  transform: scale(0.98);
+}
+.recipe-cover.data-v-53d0e073 {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 16rpx;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+.recipe-info.data-v-53d0e073 {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.recipe-title.data-v-53d0e073 {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #333333;
+  line-height: 1.4;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.recipe-meta.data-v-53d0e073 {
+  display: flex;
+  gap: 16rpx;
+  align-items: center;
+}
+.more-link-bottom.data-v-53d0e073 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4rpx;
+  margin-top: 16rpx;
+  padding: 16rpx 0;
+}
+
+/* 空状态 */
+.empty-state.data-v-53d0e073 {
+  padding: 60rpx 20rpx;
+  text-align: center;
+}
+.empty-text.data-v-53d0e073 {
+  font-size: 26rpx;
+  color: #999999;
+}
